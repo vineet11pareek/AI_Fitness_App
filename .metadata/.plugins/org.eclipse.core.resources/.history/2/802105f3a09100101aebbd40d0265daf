@@ -1,0 +1,5 @@
+package com.fitness.aiservice.listener;
+
+public class ActivityMessageListener {
+
+}

@@ -1,0 +1,5 @@
+package com.fitness.activityservices.config;
+
+public class WebClientConfig {
+
+}

@@ -1,0 +1,22 @@
+package com.fitness.aiservice.service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.fitness.aiservice.model.Recommendation;
+import com.fitness.aiservice.repository.RecommendationRepository;
+
+@Service
+public class RecommendationService {
+	
+	@Autowired
+	private RecommendationRepository recommendationRepository;
+
+	public List<Recommendation> getUserRecommendation(String userId) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}
